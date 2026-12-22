@@ -22,7 +22,7 @@ jobs:
           distribution: temurin
           java-version: "25"
           cache: gradle
-      - run: for mc in 1.21.11 26.1 26.1.1 26.1.2 26.2 26.3; do ./gradlew --no-daemon -Pminecraft_version=$mc assemble; done
+      - run: for mc in 1.21.11 26.1 26.1.1 26.1.2 26.2 26.3 26.4 26.4.1; do ./gradlew --no-daemon -Pminecraft_version=$mc assemble; done
       - env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}

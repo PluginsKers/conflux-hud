@@ -16,12 +16,12 @@ When the server provides an anvil result, the anvil shows the actual level cost 
 
 ## Installation
 
-Requires Fabric Loader 0.19.5 or newer and Fabric API for the selected Minecraft version.
+Requires Fabric Loader 0.19.5 or newer (0.20.1 or newer for 26.4 and 26.4.1) and Fabric API for the selected Minecraft version.
 
 | Minecraft | Java |
 | --- | --- |
 | 1.21.11 | 21 |
-| 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 25 |
+| 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1 | 25 |
 
 Download the matching jar from [Releases](https://github.com/PluginsKers/conflux-hud/releases/latest) and place it in your client's `mods` folder. Install only one Conflux HUD jar. Each build targets its exact Minecraft version; it does not provide cross-version server connectivity.
 
@@ -38,7 +38,7 @@ Shopping amounts are estimates until the server settles the session on closing t
 ./gradlew -Pminecraft_version=1.21.11 assemble
 ```
 
-Use `gradlew.bat` on Windows. The default target is 26.3; `minecraft_version` accepts the versions listed above. Gradle resolves the required Java toolchain.
+Use `gradlew.bat` on Windows. The default target is 26.4.1; `minecraft_version` accepts the versions listed above. Gradle resolves the required Java toolchain.
 
 Jars are written to `build/<minecraft_version>/libs/`. Install the jar without the `-sources` suffix. GitHub Actions builds every supported version on pull requests and pushes to `main`. Running the Release workflow on `main` from the Actions tab tags `v` plus the version in `gradle.properties` and publishes the jars for every supported version.
 
