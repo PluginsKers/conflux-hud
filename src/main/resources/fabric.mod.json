@@ -14,7 +14,7 @@
   "entrypoints": { "client": ["com.eyreland.conflux.hud.client.ConfluxHudClient"] },
   "mixins": ["conflux-hud.mixins.json"],
   "depends": {
-    "fabricloader": ">=0.19.5",
+    "fabricloader": ">=${loader}",
     "minecraft": "${minecraft}",
     "java": ">=${java}",
     "fabric-api": ">=${fabric}"
