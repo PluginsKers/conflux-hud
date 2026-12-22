@@ -30,4 +30,4 @@ jobs:
         run: |
           version=$(sed -n 's/^version=//p' gradle.properties)
           jars=$(ls build/*/libs/conflux-hud-*.jar | grep -v -- '-sources\.jar$')
-          gh release create "v$version" $jars --target "$GITHUB_SHA" --title "Conflux HUD $version" --notes "$NOTES" --generate-notes
+          gh release create "v$version" $jars --target "$GITHUB_SHA" --title "v$version" --notes "$NOTES" --generate-notes
