@@ -3,7 +3,7 @@ buildscript {
         maven { url = 'https://maven.fabricmc.net/' }
         mavenCentral()
     }
-    dependencies { classpath 'net.fabricmc:fabric-loom:1.16.3' }
+    dependencies { classpath 'net.fabricmc:fabric-loom:1.19.7' }
 }
 
 def mc = providers.gradleProperty('minecraft_version').getOrElse('26.3')
